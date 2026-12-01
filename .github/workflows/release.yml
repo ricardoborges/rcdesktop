@@ -14,7 +14,7 @@ permissions:
 
 env:
   # rcompose release bundled next to rcdesktop.exe
-  RCOMPOSE_VERSION: v0.1.0
+  RCOMPOSE_VERSION: v0.2.0
 
 jobs:
   build:
